@@ -1,10 +1,10 @@
-<p align="center"><img src="https://forgeai.atg.io.vn/assets/icon.png" width="112" alt="Forge AI"></p>
+<p align="center"><img src="https://forge-ai.atg.io.vn/assets/icon.png" width="112" alt="Forge AI"></p>
 
 # Forge AI downloads
 
 Forge AI is a desktop AI IDE for macOS. Pick a separate AI to plan, write code and chat: Claude Code, Codex, Cursor Agent, any OpenAI-compatible or Anthropic API, or local models through Ollama.
 
-**Website:** https://forgeai.atg.io.vn
+**Website:** https://forge-ai.atg.io.vn
 
 ## Download
 
